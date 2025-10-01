@@ -1,0 +1,19 @@
+body{
+    background-color: #bf86f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.box{
+    flex: 1;
+    padding: 70px;
+    background-color: rgb(124, 22, 192);
+    border-radius: 6px;
+
+}
